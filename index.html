@@ -1457,7 +1457,14 @@
 
         /* ── Login Google asli (Firebase Authentication); chat tetap tersimpan di browser per akun ── */
         // Config web Firebase bukan rahasia. Domain yang boleh login diatur di Firebase Console → Authentication → Settings → Authorized domains.
-        const FIREBASE_CONFIG = { apiKey: 'AIzaSyAtYE_bsNdPqtFjVGKlUxY3RPz2-Q_eUWE', authDomain: 'sou-gpt-dark-ai-v5.firebaseapp.com', projectId: 'sou-gpt-dark-ai-v5', appId: '1:806056548470:web:8e89bec025daf010092757' };
+        const FIREBASE_CONFIG = {
+            apiKey: 'AIzaSyD12o8Vd37tPuNAGDvXcvrV4FERoSyKZC4',
+            authDomain: 'sou-gpt-dark-ai-v1-360d3.firebaseapp.com',
+            projectId: 'sou-gpt-dark-ai-v1-360d3',
+            storageBucket: 'sou-gpt-dark-ai-v1-360d3.firebasestorage.app',
+            messagingSenderId: '118375094305',
+            appId: '1:118375094305:web:d6e3a7ce4ad920a248eb60'
+        };
         const FB_BASE = 'https://www.gstatic.com/firebasejs/10.14.1/';
         const fb = { A: null, auth: null };
         function errCode(e) { return (e && (e.code || e.message)) || 'error'; }
@@ -1530,6 +1537,7 @@
                 'auth/popup-blocked': 'Pop-up diblokir browser. Izinkan pop-up untuk situs ini lalu coba lagi.',
                 'auth/unauthorized-domain': 'Domain ' + location.hostname + ' belum diizinkan. Tambahkan di Firebase Console → Authentication → Settings → Authorized domains.',
                 'auth/operation-not-allowed': 'Login Google belum diaktifkan di Firebase Console → Authentication → Sign-in method.',
+                'auth/configuration-not-found': 'Firebase Authentication belum diaktifkan untuk project ini. Buka Firebase Console → Build → Authentication → Get started, lalu aktifkan Google di tab Sign-in method.',
                 'auth/network-request-failed': 'Koneksi bermasalah. Periksa internet lalu coba lagi.',
                 'auth/invalid-api-key': 'apiKey Firebase di index.html tidak valid.'
             };
